@@ -1,0 +1,21 @@
+{
+  "name": "thinkapi-typescript-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript SDK examples for ThinkAPI (OpenAI, Anthropic, Gemini)",
+  "scripts": {
+    "usage": "tsx src/usage-check.ts",
+    "openai": "tsx src/openai-responses.ts",
+    "anthropic": "tsx src/anthropic-messages.ts",
+    "gemini": "tsx src/gemini-native.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "openai": "^4.85.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

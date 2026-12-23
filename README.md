@@ -108,7 +108,8 @@ go run . -mode gemini    -model "$THINKAPI_MODEL"
 
 ## 相关链接
 
-- **立即注册**：[thinkapi.ai/auth/register](https://thinkapi.ai/auth/register)
-- **官方文档**：[快速开始](https://thinkapi.ai/zh/docs/quick-start) · [认证与地址](https://thinkapi.ai/zh/docs/authentication) · [接口端点](https://thinkapi.ai/zh/docs/endpoints) · [计费说明](https://thinkapi.ai/zh/docs/billing)
-- **免费 AI 学习中心（6 门课 · 46 节，含 Python API 实战）**：[thinkapi.ai/zh/learn](https://thinkapi.ai/zh/learn)
+- **公开模型目录与价格（免登录）**：[thinkapi.ai/zh/pricing](https://thinkapi.ai/zh/pricing) · [立即注册](https://thinkapi.ai/auth/register)
+- **官方文档与 SDK 指南**：[Python / TypeScript SDK 接入指南](https://thinkapi.ai/zh/guides/python-typescript-sdk) · [快速开始](https://thinkapi.ai/zh/docs/quick-start) · [认证与地址](https://thinkapi.ai/zh/docs/authentication) · [接口端点](https://thinkapi.ai/zh/docs/endpoints) · [计费说明](https://thinkapi.ai/zh/docs/billing)
+- **专题接入方案**：[Claude API](https://thinkapi.ai/zh/solutions/claude-api) · [GPT API](https://thinkapi.ai/zh/solutions/gpt-api) · [Gemini API](https://thinkapi.ai/zh/solutions/gemini-api) · [DeepSeek / GLM / Kimi](https://thinkapi.ai/zh/solutions/domestic-models)
+- **学习、合作与 AI 机读索引**：[免费 AI 学习中心](https://thinkapi.ai/zh/learn) · [邀请返利与合作计划](https://thinkapi.ai/zh/partners) · [`llms.txt`](https://thinkapi.ai/llms.txt)
 - **支持与社区**：[24h 服务状态](https://thinkapi.ai/zh/status) · 邮箱 `support@thinkapi.ai` · QQ 群 `1121735697` · 微信 `_OnlyAppleCanDo`

@@ -32,7 +32,7 @@ python3 python/gateway_utils.py
 
 ## Links
 
-- Register: [thinkapi.ai/auth/register](https://thinkapi.ai/auth/register)
-- Docs: [thinkapi.ai/en/docs](https://thinkapi.ai/en/docs)
-- Service Status: [thinkapi.ai/en/status](https://thinkapi.ai/en/status)
-- Free Courses: [thinkapi.ai/en/learn](https://thinkapi.ai/en/learn)
+- Public Models & Pricing: [thinkapi.ai/en/pricing](https://thinkapi.ai/en/pricing) · Register: [thinkapi.ai/auth/register](https://thinkapi.ai/auth/register)
+- SDK & API Docs: [Python / TypeScript SDK Guide](https://thinkapi.ai/en/guides/python-typescript-sdk) · [API Docs](https://thinkapi.ai/en/docs) · [All Client Guides](https://thinkapi.ai/en/guides)
+- Solutions: [Claude API](https://thinkapi.ai/en/solutions/claude-api) · [GPT API](https://thinkapi.ai/en/solutions/gpt-api) · [Gemini API](https://thinkapi.ai/en/solutions/gemini-api) · [DeepSeek / GLM / Kimi](https://thinkapi.ai/en/solutions/domestic-models)
+- Status, Learning & GEO: [24h Status](https://thinkapi.ai/en/status) · [Free Courses](https://thinkapi.ai/en/learn) · [Partners](https://thinkapi.ai/en/partners) · [`llms.txt`](https://thinkapi.ai/llms.txt)
